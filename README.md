@@ -16,11 +16,11 @@ The companion project, named synth-trace, is a small Python program that produce
 
 ## What it does
 
-| Command | Purpose | Thesis link |
-|---|---|---|
-| `generate` | Writes a labelled scenario (spoofed invoice email, script host, temp file, registry value, outbound connection, EDR alert) mixed with benign noise and one benign admin-script decoy, as JSON Lines. | Ch. 12 |
-| `analyze` | Correlates events by process GUID, time, host, user and destination, applies one teaching rule, and writes a Markdown report and JSON findings. | Ch. 8.2, 12 |
-| `custody` / `verify` | SHA-256 hashing and a chain-of-custody CSV; re-hashing detects tampering. | Ch. 8.3, App. B |
+| Command | Purpose |  
+|---|---|
+| `generate` | Writes a labelled scenario (spoofed invoice email, script host, temp file, registry value, outbound connection, EDR alert) mixed with benign noise and one benign admin-script decoy, as JSON Lines. 
+| `analyze` | Correlates events by process GUID, time, host, user and destination, applies one teaching rule, and writes a Markdown report and JSON findings. 
+| `custody` / `verify` | SHA-256 hashing and a chain-of-custody CSV; re-hashing detects tampering. 
 | `demo` | Runs all of the above. | |
 
 The analyzer never claims that AI was used. Logs cannot show whether AI helped write a lure
