@@ -1,6 +1,19 @@
 # synth-trace
 Synthetic log generator and correlation demo for digital-forensics teaching. It is the companion code for the thesis *Artificial Intelligence-Assisted Cyberattacks: Threats, Case Studies, and Forensic Analysis* (Chapters 8, 10, 12 and Appendix B).
 
+## Thesis
+
+This project accompanies the independent research thesis
+**Artificial Intelligence-Assisted Cyberattacks: Threats, Case Studies, and Forensic Analysis**
+(December 2026).
+
+- Thesis: [THESIS-URL]
+- Project description: Companion simulation project
+
+## Purpose
+
+The companion project, named synth-trace, is a small Python program that produces and analyzes the synthetic log records used in Thesis and applies the evidence-handling. It is a simulation of an email-borne script attack, modeled on techniques described in public reporting. It was not built from, and does not replay, any real incident, and it creates log lines only: no malware, exploit or payload is generated. Real logs will differ in field names, field order, formatting, timestamp precision and time zone.
+
 ## What it does
 
 | Command | Purpose | Thesis link |
