@@ -49,5 +49,4 @@ and would need tuning on real data.
 - One rule is not a detection strategy.
 - Not a forensic tool: do not use it as evidence handling software on real cases.
 
-```
 
