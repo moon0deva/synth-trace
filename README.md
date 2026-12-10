@@ -7,7 +7,8 @@ This project accompanies the independent research thesis
 **Artificial Intelligence-Assisted Cyberattacks: Threats, Case Studies, and Forensic Analysis**
 (December 2026).
 
-- Thesis: [THESIS-URL]
+- Thesis: Artificial Intelligence-Assisted Cyberattacks: Threats, Case Studies, and Forensic Analysis
+- URL : https://www.academia.edu/183277253/Artificial_Intelligence_Assisted_Cyberattacks_Threats_Case_Studies_and_Forensic_Analysis
 - Project description: Companion simulation project
 
 ## Purpose
